@@ -2,7 +2,8 @@
 **Candidate Name:** Meera Singh
 **Institution & Roll Identifier:** VIT Bhopal | 23BAI11317
 **GitHub Repository Link:** https://github.com/Meera-Singh26/yubi-challenge-bond-pricing
-**Target Commit Hash:** REPLACE_WITH_SHA
+**Target Commit Hash:** 7d52065
+ 
  
 ## 1. Problem Definition
 Price fixed-income instruments deterministically and at high throughput from term sheet + market data: day-count fractions, coupon schedules (stubs, end-of-month, business-day rolls), clean/dirty/accrued, yield solving, and price sensitivity. "Price elasticity" is interpreted as price-yield elasticity, (dP/P)/(dy/y) = −ModDur·y, since the statement gives no demand model.
