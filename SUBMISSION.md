@@ -5,7 +5,7 @@
 **Target Commit Hash:** 4aeb3e3
  
  
- 
+
 ## 1. Problem Definition
 Price fixed-income instruments deterministically and at high throughput from term sheet + market data: day-count fractions, coupon schedules (stubs, end-of-month, business-day rolls), clean/dirty/accrued, yield solving, and price sensitivity. "Price elasticity" is interpreted as price-yield elasticity, (dP/P)/(dy/y) = −ModDur·y, since the statement gives no demand model.
  
